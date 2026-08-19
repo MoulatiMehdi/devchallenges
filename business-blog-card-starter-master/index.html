@@ -3,6 +3,7 @@
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta name="description" content="responsive ui ith html and css" />
 
 		<link
 			rel="icon"
@@ -87,7 +88,7 @@
 
 				& > img:nth-child(2) {
 					width: 101%;
-					margin-bottom: -1px;
+					margin-bottom: -2px;
 				}
 			}
 			.card__body,
@@ -130,8 +131,22 @@
 	<body>
 		<div class="card">
 			<div class="card__header">
-				<img src="./resources/hero-image-1.jpg" alt="women-image" />
-				<img src="./resources/white-overlay.svg" alt="white-overlay" />
+				<img
+					height="280"
+					width="418"
+					src="./resources/hero-image-1.jpg"
+					srcset="
+						./resources/hero-image-1.jpg 2x,
+						./resources/hero-image.jpg
+					"
+					alt="women-image"
+				/>
+				<img
+					height="68"
+					width="418"
+					src="./resources/white-overlay.svg"
+					alt="white-overlay"
+				/>
 			</div>
 			<div class="card__body">
 				<h1 class="card__title">Perfect solution for small business</h1>
@@ -142,6 +157,12 @@
 			</div>
 			<div class="card__footer">
 				<img
+					srcset="
+						./resources/avatar-image-business-card.png   2x,
+						./resources/avatar-image-business-card-1.png
+					"
+					height="116"
+					width="116"
 					class="member__avatar"
 					src="./resources/avatar-image-business-card-1.png"
 					alt=""
