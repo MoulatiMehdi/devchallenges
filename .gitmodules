@@ -1,0 +1,3 @@
+[submodule "bank-dashboard-master"]
+	path = bank-dashboard-master
+	url = https://github.com/brenda-magg/Bank-Dashboard-.git
